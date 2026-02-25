@@ -13,10 +13,39 @@
   "keywords": [
     "chatbot",
     "koishi",
-    "plugin"
+    "plugin",
+    "skland",
+    "sign",
+    "森空岛",
+    "签到"
   ],
-  "devDependencies": {},
+  "author": {
+    "name": "wahaha216"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wahaha216/koishi-plugin-skland-auto-sign"
+  },
+  "koishi": {
+    "description": {
+      "en": "Skland Auto Sign",
+      "zh": "森空岛自动签到"
+    },
+    "service": {
+      "required": [
+        "http",
+        "cron"
+      ]
+    },
+    "locales": [
+      "en",
+      "zh"
+    ]
+  },
   "peerDependencies": {
     "koishi": "^4.18.0"
+  },
+  "dependencies": {
+    "crypto": "^1.0.1"
   }
 }
